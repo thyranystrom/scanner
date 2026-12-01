@@ -165,3 +165,6 @@ against every issue above so none of them can quietly come back.
 CI runs lint → tests → security scan on every push
 ([`.github/workflows/security-scan.yml`](./.github/workflows/security-scan.yml)) —
 the badge at the top links to the latest run.
+
+## AI usage
+Built with AI assistance (Claude). I defined the requirements and rule set based on my internship experience, and tested and evaluated the results.
