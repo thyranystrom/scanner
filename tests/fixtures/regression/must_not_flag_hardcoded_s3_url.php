@@ -1,7 +1,7 @@
 <?php
 // REGRESSION: A hardcoded S3 URL should NOT be flagged as SSRF
 function fetch_config() {
-    $args = wp_remote_get( 'https://krokedil-settings.s3.eu-north-1.amazonaws.com/config.json' );
+$args = wp_remote_get( 'https://example-settings.s3.amazonaws.com/config.json' ); );
     if ( is_wp_error( $args ) ) {
         return null;
     }
