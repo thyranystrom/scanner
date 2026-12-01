@@ -1,6 +1,6 @@
 """
 test_regression_v2.py
-Regression tests based on real Klarna-plugin cases and edge cases.
+Regression tests based on real-world plugin cases and edge cases.
 Ensures no rule silently stops working after future updates.
 """
 
@@ -26,7 +26,7 @@ def read(name):
 
 
 class TestFalsePositiveRegression:
-    """Real cases from the Klarna plugin that previously produced false positives."""
+    """Real-world cases that previously produced false positives."""
 
     def test_wc_get_var_suppresses_input(self):
         """wc_get_var() is a WooCommerce sanitizer -- should not be flagged."""
