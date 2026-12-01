@@ -8,8 +8,7 @@ Covers:
   == SSRF (WC-OWASP-001 -> A01) ==
   Old logic: flagged every wp_remote_get/post call that contained ANY
   variable at all ($this included). That produced three false positives
-  found while validating against a production plugin (Klarna Payments
-  for WooCommerce):
+  found while validating against a production WooCommerce payment plugin:
     - A hardcoded S3 URL assigned to $args (a result variable, not the URL)
     - $this->jwks_url  (configuration, not user input)
     - plugin_dir_url(__FILE__) (a WordPress framework constant)
